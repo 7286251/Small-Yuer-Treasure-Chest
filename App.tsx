@@ -18,21 +18,21 @@ import { Tool, Category, ThemeConfig, GlobalSettings, AtmosphereType } from './t
 import { FolderPlus, Sparkles, Heart, Zap, Gift, X, Settings, Volume2, Server, LayoutDashboard, PartyPopper, ChevronDown, ChevronUp, Image as ImageIcon, Video, Film } from 'lucide-react';
 
 const DEFAULT_GLOBAL_SETTINGS: GlobalSettings = {
-    marqueeSpeed: 20,
-    customMarqueeText: '',
-    marqueeStyleClass: '',
-    marqueeAnimClass: '',
-    siteTitle: '小渝児宝箱',
-    siteLogo: '',
-    bannerTitle: '2026小渝兒百宝箱', 
-    bannerAnimEffect: 'bounce', // Default bounce
-    aboutContent: '',
-    aboutLogo: '',
-    globalTextEffectClass: '',
-    enableSmartGreeting: true,
-    contactQQ: '307779523',
-    contactWechat: 'XiaoYu_R1999',
-    enable24HourTime: true // Default 24h
+  "marqueeSpeed": 20,
+  "customMarqueeText": "",
+  "marqueeStyleClass": "",
+  "marqueeAnimClass": "",
+  "siteTitle": "小渝児宝箱",
+  "siteLogo": "",
+  "bannerTitle": "2026小渝兒百宝箱",
+  "bannerAnimEffect": "bounce",
+  "aboutContent": "",
+  "aboutLogo": "",
+  "globalTextEffectClass": "",
+  "enableSmartGreeting": true,
+  "contactQQ": "307779523",
+  "contactWechat": "XiaoYu_R1999",
+  "enable24HourTime": true
 };
 
 // Internal Typewriter Component (Infinite Loop with Multiple Texts)
